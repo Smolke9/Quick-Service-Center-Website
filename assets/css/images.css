@@ -1,0 +1,56 @@
+/* Local Indian appliance-repair photography. Every mapped visual is horizontal, unique, local, and work-related. */
+.visual{
+  background-color:#e9f1f7!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+  background-size:contain!important;
+}
+.visual>i{display:none}
+.hero{
+  background-image:linear-gradient(90deg,rgba(2,13,27,.96) 0%,rgba(3,21,40,.84) 46%,rgba(2,13,27,.25)),url('../images/indian-repair/service-technician-team.jpg')!important;
+  background-size:auto,contain!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+  background-color:#061426!important;
+}
+.photo-frame{background:#eaf2f7 url('../images/indian-repair/service-doorstep-visit.jpg') center/contain no-repeat!important}
+.about-page .photo-frame{background-image:url('../images/indian-repair/fridge-digital-test-alt.jpg')!important}
+.booking{background-image:linear-gradient(135deg,#061426,#0b3558)!important}
+
+.strip-card:nth-child(1) .visual{background-image:url('../images/indian-repair/wm-front-load.jpg')}
+.strip-card:nth-child(2) .visual{background-image:url('../images/indian-repair/fridge-single-door.jpg')}
+.strip-card:nth-child(3) .visual{background-image:url('../images/indian-repair/ac-split-indoor-service.jpg')}
+.strip-card:nth-child(4) .visual{background-image:url('../images/indian-repair/wm-doorstep-customer.jpg')}
+.strip-card:nth-child(5) .visual{background-image:url('../images/indian-repair/appliance-wide-03.jpg')}
+
+.service-card:nth-child(1) .visual{background-image:url('../images/indian-repair/wm-drain-motor.jpg')}
+.service-card:nth-child(2) .visual{background-image:url('../images/indian-repair/wm-semi-auto.jpg')}
+.service-card:nth-child(3) .visual{background-image:url('../images/indian-repair/fridge-compressor-check.jpg')}
+.service-card:nth-child(4) .visual{background-image:url('../images/indian-repair/fridge-double-door.jpg')}
+.service-card:nth-child(5) .visual{background-image:url('../images/indian-repair/ac-outdoor-condenser.jpg')}
+.service-card:nth-child(6) .visual{background-image:url('../images/indian-repair/ac-deep-cleaning.jpg')}
+.service-card:nth-child(7) .visual{background-image:url('../images/indian-repair/service-tools-parts.jpg')}
+.service-card:nth-child(8) .visual{background-image:url('../images/indian-repair/service-multimeter-diagnosis.jpg')}
+
+.gallery-card:nth-child(1) .visual{background-image:url('../images/indian-repair/wm-bearing-oil-seal.jpg')}
+.gallery-card:nth-child(2) .visual{background-image:url('../images/indian-repair/fridge-gas-charging.jpg')}
+.gallery-card:nth-child(3) .visual{background-image:url('../images/indian-repair/ac-window-repair.jpg')}
+.gallery-card:nth-child(4) .visual{background-image:url('../images/indian-repair/fridge-drain-leakage.jpg')}
+.gallery-card:nth-child(5) .visual{background-image:url('../images/indian-repair/fridge-frost-fan.jpg')}
+.gallery-card:nth-child(6) .visual{background-image:url('../images/indian-repair/wm-leakage-inlet.jpg')}
+.gallery-card:nth-child(7) .visual{background-image:url('../images/indian-repair/wm-pcb-board-repair.jpg')}
+.gallery-card:nth-child(8) .visual{background-image:url('../images/indian-repair/fridge-side-by-side-test.jpg')}
+.gallery-card:nth-child(9) .visual{background-image:url('../images/indian-repair/wm-motor-capacitor.jpg')}
+.gallery-card:nth-child(10) .visual{background-image:url('../images/indian-repair/fridge-commercial-service.jpg')}
+
+.why-card:nth-child(1) .visual{background-image:url('../images/indian-repair/wm-drum-belt-repair.jpg')}
+.why-card:nth-child(2) .visual{background-image:url('../images/indian-repair/fridge-thermostat-sensor.jpg')}
+.why-card:nth-child(3) .visual{background-image:url('../images/indian-repair/fridge-water-leak-alt.jpg')}
+
+.navlinks{gap:18px;font-size:.8rem}
+
+/* White-card contrast correction. */
+.detail-card,.quote,.content-card,.contact-card,.why-card,.stat{color:#17263a!important}
+.detail-card h3,.quote strong,.content-card h3,.contact-card h3,.why-card h3{color:#071a30!important}
+.detail-card p,.quote p,.content-card p,.contact-card p,.why-card p{color:#52697e!important}
+.dark .detail-card .lead,.dark .quote .lead{color:#52697e!important}

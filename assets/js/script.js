@@ -1,0 +1,7 @@
+const nav=document.querySelector('.navbar'),menu=document.querySelector('.navlinks'),hamb=document.querySelector('.hamb');
+addEventListener('scroll',()=>nav?.classList.toggle('scrolled',scrollY>20));
+hamb?.addEventListener('click',()=>{menu.classList.toggle('open');hamb.innerHTML=menu.classList.contains('open')?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>'});
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const counters=document.querySelectorAll('[data-count]');const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;let el=e.target,end=+el.dataset.count,n=0,t=setInterval(()=>{n+=Math.ceil(end/35);if(n>=end){n=end;clearInterval(t)}el.textContent=n+(el.dataset.suffix||'')},35);co.unobserve(el)}));counters.forEach(x=>co.observe(x));
+document.querySelectorAll('.booking-form').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form),lines=['Hello Quick Service Center, I would like to book a service:'];for(const [k,v] of d)lines.push(`${k}: ${v}`);open(`https://wa.me/916362915596?text=${encodeURIComponent(lines.join('\n'))}`,'_blank')}));
